@@ -77,22 +77,27 @@ improve them online, with a recent focus on fine-tuning vision-language-action (
 #pubs((
   [#me, Seongmin Kim, Jongseong Chae, Jongeui Park, Jeongwoo Park, Youngchul Sung.
     "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL."
-    _Preprint_.],
+    _Preprint_. #paper("https://arxiv.org/abs/2612.28005")],
+  [#me, Jongseong Chae, Seongmin Kim, Jongeui Park, Youngchul Sung.
+    "Value-Guided Adaptive Action Chunking for Reinforcement Learning."
+    _ICLR 2027_. #paper("https://arxiv.org/abs/2605.10044")],
+  [Jongeui Park, #me, Donghwan Lee, Youngchul Sung.
+    "Spot the Difference: Efficient VLA Inference via Differential Coding."
+    _ICLR 2027_.],
   [Minho Park\*, Kinam Kim\*, Donghu Kim, Byungkun Lee, Dongyoon Hwang, #me, Junha Hyung, Hojoon Lee†, Jaegul Choo†.
     "DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning."
-    _Preprint_. #paper("https://arxiv.org/abs/2610.32093")
+    _ICLR 2027_. #paper("https://arxiv.org/abs/2610.32093")
     #link("https://davian-robotics.github.io/DiscoDemo/")[[project]]
     #link("https://github.com/DAVIAN-Robotics/DiscoDemo")[[code]]
     #link("https://huggingface.co/collections/DAVIAN-Robotics/discodemo")[[dataset]]],
-  [#me, Jongseong Chae, Seongmin Kim, Jongeui Park, Youngchul Sung.
-    "Adaptive Action Chunking via Multi-Chunk Q Value Estimation."
-    _NeurIPS 2026 Workshop PTA_. #paper("https://arxiv.org/abs/2605.10044")],
   [#me, Jongseong Chae, Jongeui Park, Youngchul Sung.
     "Flow Matching with Injected Noise for Offline-to-Online Reinforcement Learning."
-    _ICLR 2026_. #paper("https://arxiv.org/abs/2602.18117v1")],
+    _ICLR 2026_. #paper("https://arxiv.org/abs/2602.18117v1")
+    #link("https://github.com/CTID282/FINO")[[code]]],
   [Jongseong Chae, Jongeui Park, #me, Gyeongmin Kim, Seungyul Han, Youngchul Sung.
     "Flow Actor-Critic for Offline Reinforcement Learning."
-    _ICLR 2026_. #paper("https://arxiv.org/abs/2602.18015v1")],
+    _ICLR 2026_. #paper("https://arxiv.org/abs/2602.18015v1")
+    #link("https://github.com/JongseongChae/FAC")[[code]]],
   [Whiyoung Jung, Sunghoon Hong, Deunsol Yoon, Jeonghye Kim, #me, Suhyun Jung, Hyundam Yoo, Youngjin Kim,
     Chanwoo Moon, Woohyung Lim, Soonyoung Lee, Kanghoon Lee.
     "RL-Studio: A System for Multi-Phase Reinforcement Learning Experimentation."
@@ -100,10 +105,12 @@ improve them online, with a recent focus on fine-tuning vision-language-action (
   [#me, Jeonghye Kim, Whiyoung Jung, Sunghoon Hong, Deunsol Yoon, Youngsoo Jang, Geon-Hyeong Kim,
     Jongseong Chae, Youngchul Sung, Kanghoon Lee, Woohyung Lim.
     "Online Pre-Training for Offline-to-Online Reinforcement Learning."
-    _ICML 2025_. #paper("https://arxiv.org/abs/2507.08387")#lg],
+    _ICML 2025_. #paper("https://arxiv.org/abs/2507.08387")
+    #link("https://github.com/LGAI-Research/opt")[[code]]#lg],
   [Jeonghye Kim, #me, Whiyoung Jung, Sunghoon Hong, Deunsol Yoon, Youngchul Sung, Kanghoon Lee, Woohyung Lim.
     "Penalizing Infeasible Actions and Reward Scaling in Reinforcement Learning with Offline Data."
-    _ICML 2025_. #text(fill: rgb("#b22222"))[*Spotlight*] #paper("https://arxiv.org/abs/2507.08761")#lg],
+    _ICML 2025_. #text(fill: rgb("#b22222"))[*Spotlight*] #paper("https://arxiv.org/abs/2507.08761")
+    #link("https://github.com/LGAI-Research/pars")[[code]]#lg],
   [Woojun Kim\*, #me\*, Jongeui Park, Youngchul Sung.
     "Sample-efficient and Safe Deep Reinforcement Learning via Reset Deep Ensemble Agents."
     _NeurIPS 2023_. #paper("https://arxiv.org/abs/2310.20287")],
