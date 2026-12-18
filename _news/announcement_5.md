@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Three papers (<a href="https://arxiv.org/abs/2605.10044">Value-Guided Adaptive Action Chunking</a>, Spot the Difference, <a href="https://arxiv.org/abs/2610.32093">DiscoDemo</a>) accepted to ICLR 2027.
+Three papers (<a href="https://arxiv.org/abs/2605.10044">ACH</a>, D-VLA, <a href="https://arxiv.org/abs/2610.32093">DiscoDemo</a>) accepted to ICLR 2027.
