@@ -59,7 +59,7 @@ improve them online, with a recent focus on fine-tuning vision-language-action (
   #link("https://sites.google.com/view/sisrelkaist")[Smart Information Systems Research Lab (SISReL)] \
   Advisor: Prof. #link("https://sites.google.com/view/youngchulsung")[Youngchul Sung]
 ]
-#entry([*Ph.D.*, Korea Advanced Institute of Science and Technology (KAIST)], [2024 -- Present], body: sisrel)
+#entry([*Ph.D.*, Korea Advanced Institute of Science and Technology (KAIST)], [2024 -- Aug 2027 (Expected)], body: sisrel)
 #entry([*M.S.*, Korea Advanced Institute of Science and Technology (KAIST)], [2022 -- 2024], body: sisrel)
 #entry([*B.S.* in Electrical Engineering, Korea University], [2018 -- 2022])
 
